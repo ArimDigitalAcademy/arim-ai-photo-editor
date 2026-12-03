@@ -1,0 +1,34 @@
+PRIVACY POLICY — ARIM AI PHOTO EDITOR PRO - UNLIMITED (MICROSOFT STORE ADD-ON)
+
+Publisher: ARIM DIGITAL ACADEMY
+Add-On Product: ARIM AI Photo Editor Pro - Unlimited (Microsoft Store Add-On)
+Parent Application: ARIM AI Photo Editor for Windows
+Effective Date: December 2026
+
+1. SCOPE OF THIS PRIVACY POLICY
+This Privacy Policy applies specifically to the "ARIM AI Photo Editor Pro - Unlimited" durable add-on ,offered inside ARIM AI Photo Editor on the Microsoft Store. This add-on provides a one-time, lifetime upgrade that removes daily free output limits across Save, Export For ID, Print, and ID Photo Maker sheet exports.
+
+2. NO PERSONAL DATA OR ACCOUNT COLLECTION
+ARIM DIGITAL ACADEMY does not require you to create an account, sign in, or submit personal registration details to purchase, activate, or use the ARIM AI Photo Editor Pro add-on. We do not collect, harvest, rent, or sell your personal information, photos, or documents.
+
+3. MICROSOFT STORE PAYMENT & BILLING PROCESSING
+All purchases, currency conversions, taxes, receipts, and refunds for ARIM AI Photo Editor Pro - Unlimited are processed exclusively through official Microsoft Store commerce services.
+- ARIM DIGITAL ACADEMY never receives, accesses, or stores your payment card numbers, UPI details, bank account information, billing address, or Microsoft account credentials.
+- Your purchase transaction is governed by the Microsoft Privacy Statement (https://privacy.microsoft.com/privacystatement) and Microsoft Store Terms of Sale.
+
+4. LICENSE VERIFICATION & OFFLINE ACTIVATION DATA
+To verify your Pro add-on ownership and allow you to use Pro features offline:
+- Online Store Verification: When you purchase or restore the Pro add-on, the application queries the official Windows Store licensing service (Windows.Services.Store) on your device to confirm whether add-on 9PJGRGHLP55W is active on your Microsoft Store account. No personal photos or user files are shared during this check.
+- Local Encrypted License Cache: Once Pro ownership is confirmed, the application stores a local, non-personal activation flag encrypted with Windows Data Protection (DPAPI) on your Windows PC. This allows your Pro license to remain active 100% offline without requiring an ongoing internet connection.
+
+5. 100% LOCAL PHOTO & AI PROCESSING ON PRO PLAN
+Upgrading to ARIM AI Photo Editor Pro - Unlimited unlocks unlimited exports locally on your computer. All photo editing, ID Photo Maker sheet layouts, EXIF metadata stripping, and AI background removal continue to run 100% offline on your own hardware. None of your images are ever transmitted to external servers.
+
+6. CHILDREN'S PRIVACY
+ARIM AI Photo Editor Pro - Unlimited does not knowingly collect personal data from children under the age of 13.
+
+7. UPDATES TO THIS PRIVACY POLICY
+We may update this Privacy Policy if required by Microsoft Store policies or future Pro add-on updates. Any updates will be published on this page with an updated effective date.
+
+8. CONTACT INFORMATION
+For support or privacy questions regarding ARIM AI Photo Editor Pro - Unlimited, please contact ARIM DIGITAL ACADEMY at: arimdigital@gmail.com
