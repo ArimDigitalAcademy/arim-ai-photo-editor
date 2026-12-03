@@ -1,0 +1,33 @@
+PRIVACY POLICY — ARIM AI PHOTO EDITOR
+
+Publisher: ARIM DIGITAL ACADEMY 
+Applicable Products: ARIM AI Photo Editor & ARIM AI Photo Editor Pro - Unlimited (Microsoft Store Add-On)
+Effective Date: December 2026
+
+1. OVERVIEW & OFFLINE-FIRST COMMITMENT
+ARIM AI Photo Editor is built as a privacy-first Windows desktop photo editor. We do not require user accounts, sign-ins, or registration, and we do not collect, store, or sell your personal photos or personal files.
+
+2. 100% LOCAL PHOTO & AI PROCESSING
+All image editing features—including cropping, straightening, resizing, color adjustments, borders, text overlays, ID Photo Maker sheet generation, and AI background removal—run completely locally on your Windows PC. Your photos and edited files are never uploaded to our servers or any third-party cloud service.
+
+3. LIMITED INTERNET USAGE
+While all photo editing works offline, the application uses a limited internet connection solely for two operational functions:
+- Microsoft Store Licensing & In-App Purchases: The app connects directly to official Microsoft Store services to verify Pro add-on ownership and process one-time Pro upgrades. All payments and billing details are handled exclusively by Microsoft; ARIM DIGITAL ACADEMY never sees or stores your card, UPI, or billing information.
+- Anonymous Network Time Check: When online, the app may read a public HTTP server timestamp (Date header) to verify accurate calendar time for the daily free export reset. No personal data, device identifiers, or photo data are sent in this request.
+
+4. LOCAL DEVICE DATA & PRIVACY PROTECTIONS
+- Windows Display Name: The app displays your local Windows user profile name on the welcome header strictly on your screen. This name is never transmitted over the network or stored on external servers.
+- Encrypted Quota & License State: To track daily free outputs and preserve offline Pro activation, the app stores a local, encrypted state record protected by Windows Data Protection.
+- Automatic EXIF Metadata Stripping: When exporting ID photos, the app strips embedded EXIF camera and location metadata to protect your privacy on external portals.
+
+5. THIRD-PARTY SERVICES & EXTERNAL LINKS
+In-app purchases are governed by the Microsoft Privacy Statement (https://privacy.microsoft.com/privacystatement). If you open external web links from inside the app (such as viewing this Privacy Policy in a browser), your web browser's privacy terms apply.
+
+6. CHILDREN'S PRIVACY
+ARIM AI Photo Editor does not knowingly collect any personal information from children under the age of 13.
+
+7. CHANGES TO THIS PRIVACY POLICY
+We may update this Privacy Policy from time to time to reflect app updates or Microsoft Store requirements. Updated versions will be posted on this page with a revised effective date.
+
+8. CONTACT US
+If you have any questions about this Privacy Policy or ARIM AI Photo Editor, please contact ARIM DIGITAL ACADEMY at: arimdigital@gmail.com
